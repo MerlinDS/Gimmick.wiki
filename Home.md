@@ -12,8 +12,8 @@ For more information visit [official Entity Systems Wiki](http://entity-systems.
 Gimmick is the fast and simple CES framework for ActionScript3 (and js in future)
 
 ##Main goals of "Gimmick" development
-*Fast and ease ECS framework
-*mart and rapid filtration of entities by their components getEntities(ComponentType1, ..., ComponentTypeN)
-*Consistency and homogeneity of components in memory
-*Operations with parallel systems( ActionScript Workers support )
+* Fast and ease ECS framework
+* Smart and rapid filtration of entities by their components getEntities(ComponentType1, ..., ComponentTypeN)
+* Consistency and homogeneity of components in memory
+* Operations with parallel systems( ActionScript Workers support )
 
