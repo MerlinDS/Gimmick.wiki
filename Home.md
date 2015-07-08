@@ -8,6 +8,8 @@ Gimmick is the fast and simple [CES](https://github.com/MerlinDS/Gimmick/wiki/Co
 * Consistency and homogeneity of components in memory
 * Operations with parallel systems( [ActionScript Workers support](http://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/system/Worker.html) )
 
+Visit to see opened tasks and plans:[https://github.com/MerlinDS/Gimmick/issues](https://github.com/MerlinDS/Gimmick/issues?q=is%3Aopen+is%3Aissue+label%3ATODO)
+
 More documentation (API, best practices, etc) will be available after ending of development of first library prototype.
 
 If you are interested feel free to ask questions:
