@@ -10,6 +10,7 @@ Gimmick is the fast and simple [CES](https://github.com/MerlinDS/Gimmick/wiki/Co
 
 ##Links
 * [Gimmick-Examples](https://github.com/MerlinDS/Gimmick-Examples)
+* [Gimmick API](http://gimmick.merlinds.com/)
 * [Opened tasks and plans](https://github.com/MerlinDS/Gimmick/issues?q=is%3Aopen+is%3Aissue+label%3ATODO)
 
 More documentation (API, best practices, etc) will be available after ending of development of first library prototype.
