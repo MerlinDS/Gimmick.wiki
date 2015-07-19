@@ -94,3 +94,5 @@ Usage (Main class of the application):
         }
         
     }
+
+More Examples you can found in [Gimmick-Examples](https://github.com/MerlinDS/Gimmick-Examples)
